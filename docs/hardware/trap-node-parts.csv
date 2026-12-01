@@ -1,0 +1,9 @@
+Role,Part,Chip,Interfaces,Why consider it,Status,Link
+Thread module,Fanstel BT840X,nRF52840,"SPI, GPIO, ADC",Built-in power amplifier for extra range; Thread supported. Best fit for 300 m through trees.,Lead pick,https://fanstel.squarespace.com/bt840f-nrf52840-ble-5-module-secure-iot-802154-thread-zigbee-1
+Thread module,Raytac MDBT50Q,nRF52840,"SPI, GPIO, ADC","Cheap and common, with easy breakout boards.",Alternative,https://www.sparkfun.com/nordic-nrf52840-ble-module-mdbt50q-1mv2.html
+Thread module,Silicon Labs MGM240P (+20 dBm),EFR32MG24,"SPI, GPIO, ADC",High transmit power without an external amplifier; Zephyr board support.,Alternative,https://silabs.com/wireless/zigbee/efr32mg24-series-2-modules
+868 MHz receiver,HopeRF RFM69HCW,RFM69,SPI + IRQ pin,"Simple and proven; hardware address filtering, CRC and AES; good libraries. AES doesn't stop replays, so keep turn ID and fire number checks in firmware.",Lead pick,https://github.com/LowPowerLab/RFM69
+868 MHz receiver,Ebyte E22 module,Semtech SX1262,SPI + IRQ pin,"Better sensitivity and range. Use fast FSK mode for FIRE, not LoRa (too slow per packet).",Alternative,
+868 MHz receiver,CC1101 module,TI CC1101,SPI + IRQ pin,"Very cheap with a good packet handler, but older and weaker on range.",Fallback,
+Prototype kit,nRF52840 dev board or BT840X evaluation board,nRF52840,"USB, headers",Bench trap node. First test: time from FIRE received to release output switching.,Lead pick,https://www.digikey.ca/en/products/detail/fanstel-corp/EV-BT840X/11487033
+Prototype kit,Adafruit RFM69HCW breakout (868 MHz),RFM69,SPI + IRQ pin,Easy 868 MHz receiver for prototyping.,Lead pick,https://shop.pimoroni.com/en-no/products/adafruit-rfm69hcw-transceiver-radio-breakout
